@@ -1,6 +1,6 @@
 # Hi, I'm Otis Hutcherson 👋
 
-## Cybersecurity Analyst | CompTIA Security+ | Windows Security | Active Directory | PowerShell
+## Cybersecurity Professional | GRC | IT Risk Management | Security+ | ISC2 CC | B.S. Cybersecurity | U.S. Army Veteran
 
 I'm a cybersecurity professional with experience supporting enterprise backup and recovery environments, investigating Windows and Linux systems, and building hands-on security labs. My interests include Security Operations (SOC), threat detection, incident response, Windows security, Active Directory, and PowerShell automation.
 
