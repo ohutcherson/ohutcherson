@@ -5,6 +5,7 @@
 
 ![CompTIA Security+](https://img.shields.io/badge/CompTIA-Security%2B-red)
 ![ISC2 CC](https://img.shields.io/badge/ISC2-Certified%20in%20Cybersecurity-green)
+![CGRC](https://img.shields.io/badge/ISC2%20CGRC-In%20Progress-orange)
 ![Education](https://img.shields.io/badge/B.S.-Cybersecurity-blue)
 ![Veteran](https://img.shields.io/badge/U.S.%20Army-Veteran-olive)
 
